@@ -1,0 +1,299 @@
+1
+00:00:00,000 --> 00:00:04,549
+Imagine you run a shop, and every month one in
+
+2
+00:00:04,549 --> 00:00:09,099
+four of your customers walks out and never comes back.
+
+3
+00:00:09,099 --> 00:00:14,103
+That is what is happening in this telecom customer data, a
+
+4
+00:00:14,103 --> 00:00:18,652
+public dataset that mirrors a problem many subscription businesses share.
+
+5
+00:00:18,652 --> 00:00:23,201
+Today I will show you who is leaving, why they
+
+6
+00:00:23,201 --> 00:00:27,751
+leave, and what a small, targeted change could be worth.
+
+7
+00:00:27,751 --> 00:00:32,300
+At the end, I will ask you for one decision.
+
+8
+00:00:32,300 --> 00:00:33,662
+First, the context.
+
+9
+00:00:33,662 --> 00:00:37,748
+Churn simply means a customer who stops paying us.
+
+10
+00:00:37,748 --> 00:00:40,018
+We looked at 7,032 customers.
+
+11
+00:00:40,018 --> 00:00:41,834
+Of those, 1,869 left.
+
+12
+00:00:41,834 --> 00:00:45,921
+That is 26.6 percent, more than one in four.
+
+13
+00:00:45,921 --> 00:00:51,823
+And here is what makes it hurt: the customers who leave pay more
+
+14
+00:00:51,823 --> 00:00:57,725
+than the ones who stay, about 74 dollars a month compared with 61.
+
+15
+00:00:57,725 --> 00:01:01,357
+So we are not just losing our cheapest
+
+16
+00:01:01,357 --> 00:01:04,990
+customers, we are losing some of our best.
+
+17
+00:01:04,990 --> 00:01:08,622
+The question is, is this random, or is
+
+18
+00:01:08,622 --> 00:01:11,800
+there a pattern we can act on?
+
+19
+00:01:11,800 --> 00:01:16,341
+There is a pattern, and it starts with the contract.
+
+20
+00:01:16,341 --> 00:01:20,428
+Customers on a month-to-month plan leave at 42.7 percent.
+
+21
+00:01:20,428 --> 00:01:23,606
+On a one-year contract, 11 percent leave.
+
+22
+00:01:23,606 --> 00:01:28,147
+On a two-year contract, fewer than 3 in 100 leave.
+
+23
+00:01:28,147 --> 00:01:32,234
+Think about what that means in plain terms: out
+
+24
+00:01:32,234 --> 00:01:35,866
+of every ten month-to-month customers, about four leave.
+
+25
+00:01:35,866 --> 00:01:39,045
+Same company, same service, completely different outcome.
+
+26
+00:01:39,045 --> 00:01:44,948
+Month-to-month customers are free to walk away at any time, and many do.
+
+27
+00:01:44,948 --> 00:01:49,489
+And this is the biggest group: more than half of
+
+28
+00:01:49,489 --> 00:01:53,576
+all our customers, 3,875 people, are on month-to-month plans.
+
+29
+00:01:53,576 --> 00:01:56,300
+That is where the risk sits.
+
+30
+00:01:56,300 --> 00:01:58,570
+The second clue is time.
+
+31
+00:01:58,570 --> 00:02:02,657
+Of customers in their first year, 47.7 percent left.
+
+32
+00:02:02,657 --> 00:02:06,743
+By the time a customer has been with us
+
+33
+00:02:06,743 --> 00:02:10,376
+four years, that falls to under 10 percent.
+
+34
+00:02:10,376 --> 00:02:16,278
+Think of a leaky bucket that leaks the most when it is new.
+
+35
+00:02:16,278 --> 00:02:20,365
+So the first twelve months are the danger zone.
+
+36
+00:02:20,365 --> 00:02:25,814
+If we can get customers through year one, most of them stay.
+
+37
+00:02:25,814 --> 00:02:29,900
+Customers decide very early whether we are worth keeping.
+
+38
+00:02:29,900 --> 00:02:35,356
+The third clue is what I call the small things we control.
+
+39
+00:02:35,356 --> 00:02:39,448
+Customers who pay by electronic check, where they have
+
+40
+00:02:39,448 --> 00:02:43,085
+to act every month, leave at 45 percent.
+
+41
+00:02:43,085 --> 00:02:47,177
+Customers on automatic payment leave at about 16 percent.
+
+42
+00:02:47,177 --> 00:02:52,178
+And among internet customers, those without tech support leave at 42
+
+43
+00:02:52,178 --> 00:02:56,724
+percent, compared with 15 percent for those who have it.
+
+44
+00:02:56,724 --> 00:03:00,816
+Each of these is a choice we can influence.
+
+45
+00:03:00,816 --> 00:03:03,544
+These are not big, expensive changes.
+
+46
+00:03:03,544 --> 00:03:09,000
+A payment setting and a support add-on are things we can offer.
+
+47
+00:03:09,000 --> 00:03:11,271
+So what is it worth?
+
+48
+00:03:11,271 --> 00:03:15,812
+If we reduce churn by just five percent, meaning 26.6
+
+49
+00:03:15,812 --> 00:03:19,900
+percent falls to 25.2, we keep about 93 customers.
+
+50
+00:03:19,900 --> 00:03:23,533
+At their average bill, that is around 83
+
+51
+00:03:23,533 --> 00:03:26,712
+thousand dollars over the next twelve months.
+
+52
+00:03:26,712 --> 00:03:31,254
+If we aim higher and cut churn by five full
+
+53
+00:03:31,254 --> 00:03:35,342
+points, the figure rises to about 314 thousand dollars.
+
+54
+00:03:35,342 --> 00:03:41,246
+These are estimates, and they assume saved customers keep paying for a year.
+
+55
+00:03:41,246 --> 00:03:45,333
+They are also before the cost of any offers,
+
+56
+00:03:45,333 --> 00:03:48,967
+so the real benefit will be somewhat lower.
+
+57
+00:03:48,967 --> 00:03:52,600
+But even the cautious number is worth testing.
+
+58
+00:03:52,600 --> 00:03:54,874
+Here is what I recommend.
+
+59
+00:03:54,874 --> 00:04:00,332
+Run a ninety-day pilot aimed at month-to-month customers in their first year.
+
+60
+00:04:00,332 --> 00:04:04,881
+Offer a discounted one-year plan, a small incentive to switch
+
+61
+00:04:04,881 --> 00:04:09,429
+to automatic payment, and a free trial of tech support.
+
+62
+00:04:09,429 --> 00:04:10,794
+Why a pilot?
+
+63
+00:04:10,794 --> 00:04:16,706
+Because it lets us measure the real effect before we spend on everyone.
+
+64
+00:04:16,706 --> 00:04:20,800
+Compare them with a similar group that gets nothing.
+
+65
+00:04:20,800 --> 00:04:27,168
+Success means churn in the pilot group ending up clearly below the comparison group.
+
+66
+00:04:27,168 --> 00:04:30,352
+If it does, we roll it out.
+
+67
+00:04:30,352 --> 00:04:34,900
+The decision I need from you today: approve the pilot.
+
+68
+00:04:34,900 --> 00:04:39,898
+To recap: customers leave on flexible contracts, in their first year,
+
+69
+00:04:39,898 --> 00:04:44,442
+and where payment and support are not set up well.
+
+70
+00:04:44,442 --> 00:04:48,532
+Those are exactly the places where we can act.
+
+71
+00:04:48,532 --> 00:04:49,895
+One honest caution.
+
+72
+00:04:49,895 --> 00:04:53,530
+This data shows patterns, not proof of cause,
+
+73
+00:04:53,530 --> 00:04:57,165
+and that is exactly why we test first.
+
+74
+00:04:57,165 --> 00:04:58,074
+Thank you.
+
+75
+00:04:58,074 --> 00:05:00,800
+I am happy to take questions.

@@ -1,0 +1,10 @@
+scenario,customers_saved,avg_monthly_charge,months_retained,revenue_saved
+A: churn rate x 0.95 (5% relative cut),93,74.44,6,41739
+A: churn rate x 0.95 (5% relative cut),93,74.44,12,83479
+A: churn rate x 0.95 (5% relative cut),93,74.44,24,166957
+B: churn rate minus 5 points (all customers),352,74.44,6,157041
+B: churn rate minus 5 points (all customers),352,74.44,12,314083
+B: churn rate minus 5 points (all customers),352,74.44,24,628166
+"C: minus 5 points, month-to-month only",194,73.02,6,84885
+"C: minus 5 points, month-to-month only",194,73.02,12,169770
+"C: minus 5 points, month-to-month only",194,73.02,24,339540

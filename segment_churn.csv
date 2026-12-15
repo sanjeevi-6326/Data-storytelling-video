@@ -1,0 +1,52 @@
+factor,level,customers,churned,churn_rate_%
+Contract,Month-to-month,3875,1655,42.7
+Contract,One year,1472,166,11.3
+Contract,Two year,1685,48,2.8
+tenure_band,0-12m,2175,1037,47.7
+tenure_band,13-24m,1024,294,28.7
+tenure_band,25-48m,1594,325,20.4
+tenure_band,49-72m,2239,213,9.5
+InternetService,DSL,2416,459,19.0
+InternetService,Fiber optic,3096,1297,41.9
+InternetService,No,1520,113,7.4
+OnlineSecurity,No,3497,1461,41.8
+OnlineSecurity,No internet service,1520,113,7.4
+OnlineSecurity,Yes,2015,295,14.6
+TechSupport,No,3472,1446,41.6
+TechSupport,No internet service,1520,113,7.4
+TechSupport,Yes,2040,310,15.2
+PaymentMethod,Bank transfer (automatic),1542,258,16.7
+PaymentMethod,Credit card (automatic),1521,232,15.3
+PaymentMethod,Electronic check,2365,1071,45.3
+PaymentMethod,Mailed check,1604,308,19.2
+charge_band,<$35,1729,189,10.9
+charge_band,$35-70,1722,413,24.0
+charge_band,$70-90,1842,697,37.8
+charge_band,>$90,1739,570,32.8
+OnlineBackup,No,3087,1233,39.9
+OnlineBackup,No internet service,1520,113,7.4
+OnlineBackup,Yes,2425,523,21.6
+DeviceProtection,No,3094,1211,39.1
+DeviceProtection,No internet service,1520,113,7.4
+DeviceProtection,Yes,2418,545,22.5
+PaperlessBilling,No,2864,469,16.4
+PaperlessBilling,Yes,4168,1400,33.6
+SeniorCitizen,No,5890,1393,23.7
+SeniorCitizen,Yes,1142,476,41.7
+Partner,No,3639,1200,33.0
+Partner,Yes,3393,669,19.7
+Dependents,No,4933,1543,31.3
+Dependents,Yes,2099,326,15.5
+StreamingTV,No,2809,942,33.5
+StreamingTV,No internet service,1520,113,7.4
+StreamingTV,Yes,2703,814,30.1
+StreamingMovies,No,2781,938,33.7
+StreamingMovies,No internet service,1520,113,7.4
+StreamingMovies,Yes,2731,818,30.0
+MultipleLines,No,3385,849,25.1
+MultipleLines,No phone service,680,170,25.0
+MultipleLines,Yes,2967,850,28.6
+PhoneService,No,680,170,25.0
+PhoneService,Yes,6352,1699,26.7
+gender,Female,3483,939,27.0
+gender,Male,3549,930,26.2
